@@ -1,3 +1,6 @@
+# Nombre del Proyecto: Análisis de Churn de Clientes con Múltiples Modelos de Machine Learning
+# significa que el proyecto está dedicado a evaluar y comparar varios algoritmos de Machine Learning (Multimodelo) 
+# para predecir qué clientes tienen mayor probabilidad de abandonar
 
 import numpy as np
 from sklearn.model_selection import train_test_split
@@ -18,7 +21,6 @@ X = np.array([
 
 # Etiqueta: 1 si el cliente abandonó (churn), 0 si no
 y = np.array([0, 0, 1, 0, 1, 0, 1, 1, 0, 1, 1, 0, 0, 1, 0])
-
 print("--- Datos de Clientes (Simulados) ---")
 print("Características (X):")
 print(X)
